@@ -502,6 +502,8 @@
       var kv = el.getAttribute("data-set").split("="), key = kv[0], val = kv.slice(1).join("=");
       if (key === "tab") { state.tab = val; render(); return; }
       if (key === "sort") { state.plan.sort = val; render(); return; }
+      if (key === "year") { state.plan.year = parseInt(val, 10); state.calYear = state.plan.year; state.plan.limit = 12; state.plan.showAll = false; lsSet("lw_plan", state.plan); render(); return; }
+      if (key === "country") { state.plan.country = val; lsSet("lw_plan", state.plan); render(); return; }
     }
     var act = el.getAttribute("data-act"); if (!act) return;
     if (act === "pto:+") { setPto(state.plan.pto + 1); return; }
