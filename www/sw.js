@@ -1,5 +1,6 @@
 /* LongWeekend service worker — offline-first app shell (cache-first, network fallback). */
-const CACHE = "longweekend-v1.0.5";
+const CACHE = "longweekend-v1.0.6";
+const PREFIX = "longweekend-";
 const COUNTRIES = ["KR", "US", "GB", "JP", "CA", "AU"];
 const YEARS = [2026, 2027, 2028];
 const HOLIDAY_FILES = [];
@@ -24,7 +25,7 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.indexOf(PREFIX) === 0 && k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
