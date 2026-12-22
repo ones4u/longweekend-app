@@ -1,5 +1,5 @@
 /* LongWeekend service worker — offline-first app shell (cache-first, network fallback). */
-const CACHE = "longweekend-v1.0.0";
+const CACHE = "longweekend-v1.0.1";
 const COUNTRIES = ["KR", "US", "GB", "JP", "CA", "AU"];
 const YEARS = [2026, 2027, 2028];
 const HOLIDAY_FILES = [];
