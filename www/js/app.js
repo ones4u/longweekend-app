@@ -75,7 +75,7 @@
     $("adTitle").textContent = L("Banner ad placement (test)", "배너 광고 자리 (테스트)");
     $("adSub").textContent = L("Fixed at the bottom · never covers results · no real ad requests", "하단 고정 · 결과를 가리지 않음 · 실제 광고 요청 없음");
     applyTheme();
-    var tabs = [["plan", "✦", L("Plan", "연차계획")], ["calendar", "📅", L("Calendar", "달력")], ["team", "👥", L("Team", "팀 비교")], ["saved", "★", L("Saved", "저장·설정")]];
+    var tabs = [["plan", "✦", L("Plan", "연차계획")], ["calendar", "▤", L("Calendar", "달력")], ["team", "◎", L("Team", "팀 비교")], ["saved", "★", L("Saved", "저장·설정")]];
     $("bottomnav").innerHTML = tabs.map(function (t) {
       return '<button type="button" data-set="tab=' + t[0] + '" ' + (state.tab === t[0] ? 'aria-current="page"' : "") + '><span class="ico" aria-hidden="true">' + t[1] + "</span>" + t[2] + "</button>";
     }).join("");
@@ -122,7 +122,7 @@
     return '<div class="win-card' + (rank === 1 ? " top" : "") + '" data-win="' + w.start + ":" + w.end + '">' +
       (rank ? '<span class="rank-tag">TOP ' + rank + "</span>" : "") +
       '<div class="win-stats"><span class="days">' + w.totalDays + ' <small>' + L("days off", "일 휴식") + '</small></span><span class="stat">' + L("PTO", "연차") + " <b>" + w.ptoDays + '</b></span><span class="stat">' + L("Efficiency", "효율") + " <b>" + esc(fmtEff(w)) + "</b></span>" + (w.crossesYear ? '<span class="badge info">' + L("crosses year", "연도 넘김") + "</span>" : "") + "</div>" +
-      '<div class="win-range">📅 ' + esc(core.dateRangeLabel(w, state.lang)) + "</div>" +
+      '<div class="win-range">▤ ' + esc(core.dateRangeLabel(w, state.lang)) + "</div>" +
       '<div class="win-reason">' + esc(core.reasonText(w, state.lang)) + "</div>" + ptoChipList(w) +
       '<div class="win-actions">' +
       '<button type="button" class="btn small primary" data-act="share" data-start="' + w.start + '" data-end="' + w.end + '">📤 ' + L("Share", "공유") + "</button>" +
