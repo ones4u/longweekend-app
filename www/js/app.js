@@ -26,11 +26,11 @@
     weekStart: lsGet("lw_weekstart", "mon"),
     plan: {
       country: savedPlan.country || defaultCountry(),
-      year: savedPlan.year || core.DEFAULT_YEAR,
+      year: parseInt(savedPlan.year, 10) || core.DEFAULT_YEAR,
       pto: typeof savedPlan.pto === "number" ? savedPlan.pto : 3,
       showAll: false, sort: "total", limit: 12
     },
-    calYear: savedPlan.year || core.DEFAULT_YEAR,
+    calYear: parseInt(savedPlan.year, 10) || core.DEFAULT_YEAR,
     calSel: null,
     team: { countries: ["KR", "US"], year: core.DEFAULT_YEAR, showAllGaps: false },
     saved: lsGet("lw_saved", []),
@@ -222,7 +222,7 @@
       h += '<div class="day-detail"><strong>' + state.calSel + " (" + wd + ")</strong> ";
       if (entries.length) {
         h += entries.map(function (e) {
-          return '<div style="margin-top:6px">' + esc(state.lang === "ko" ? e.localName : e.name) + (e.localName && e.localName !== e.name ? ' <span class="muted small">' + esc(e.localName) + "</span>" : "") + " " +
+          return '<div style="margin-top:6px">' + esc(state.lang === "ko" ? e.localName : e.name) + (state.lang !== "ko" && e.localName && e.localName !== e.name ? ' <span class="muted small">' + esc(e.localName) + "</span>" : "") + " " +
             '<span class="badge ' + (e.type === "substitute" ? "info" : (e.type === "temporary" ? "warn" : "ok")) + '">' + (e.type === "substitute" ? L("substitute", "대체공휴일") : (e.type === "temporary" ? L("temporary", "임시공휴일") : L("public holiday", "공휴일"))) + "</span>" +
             (e.regional ? ' <span class="badge gold">' + esc(e.regional) + "</span>" : "") +
             (e.note ? '<div class="note" style="margin-top:2px">' + esc(e.note) + "</div>" : "") + "</div>";
@@ -572,7 +572,7 @@
         MAP[c.iso] = core.indexHolidays([HOL[c.iso][2026], HOL[c.iso][2027], HOL[c.iso][2028]]);
       });
       if (!HOL[state.plan.country]) state.plan.country = "US";
-      if (HOL[state.plan.country] && ![2026, 2027, 2028].indexOf(state.plan.year)) state.plan.year = core.DEFAULT_YEAR;
+      if (HOL[state.plan.country] && [2026, 2027, 2028].indexOf(state.plan.year) === -1) state.plan.year = core.DEFAULT_YEAR;
       boot();
     }).catch(function () {
       $("view").innerHTML = '<section class="card"><h2>LongWeekend</h2><p class="muted">' + L("Could not load the bundled holiday data.", "번들 공휴일 데이터를 불러오지 못했습니다.") + "</p></section>";
