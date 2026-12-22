@@ -111,7 +111,7 @@
     return '<div class="stepper"><button type="button" data-act="pto:-" aria-label="' + esc(L("Decrease PTO days", "연차 줄이기")) + '">−</button>' +
       '<div class="val" id="ptoVal">' + state.plan.pto + '<small>' + L("PTO days", "연차 일수") + "</small></div>" +
       '<button type="button" data-act="pto:+" aria-label="' + esc(L("Increase PTO days", "연차 늘리기")) + '">＋</button>' +
-      '<div class="chips" style="padding:0 0 0 4px">' + [0, 1, 2, 3, 5, 10].map(function (n) { return '<button type="button" class="chip small' + (state.plan.pto === n ? " active" : "") + '" data-act="pto:' + n + '">' + n + "일</button>"; }).join("") + "</div></div>";
+      '<div class="chips" style="padding:0 0 0 4px">' + [0, 1, 2, 3, 5, 10].map(function (n) { return '<button type="button" class="chip small' + (state.plan.pto === n ? " active" : "") + '" data-act="pto:' + n + '">' + L(n + "d", n + "일") + "</button>"; }).join("") + "</div></div>";
   }
   function ptoChipList(w) {
     if (!w.ptoDates.length) return "";
