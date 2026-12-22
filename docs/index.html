@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#4338ca">
+  <title>LongWeekend — Public Holidays &amp; PTO Optimizer</title>
+  <meta name="description" content="LongWeekend finds the best long weekends from 2026–2028 public holidays for South Korea, US, UK, Japan, Canada and Australia. Pick your PTO days, see the best breaks, share a card and compare team holidays. Works offline.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">🌴</span>
+      <div>
+        <h1>LongWeekend</h1>
+        <p id="appSubtitle">Public holidays · PTO optimizer</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="langBtn" class="pill" type="button" aria-label="Language English or Korean">한</button>
+      <button id="themeBtn" class="pill" type="button" aria-label="Theme light, dark or system">☼</button>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1" aria-live="polite"></main>
+
+  <aside id="adSlot" class="ad-slot" aria-label="Ad placement preview">
+    <div class="ad-inner">
+      <span class="ad-tag">AD</span>
+      <div><strong id="adTitle">Banner ad placement (test)</strong><span id="adSub">Fixed at the bottom · never covers results · no real ad requests</span></div>
+    </div>
+  </aside>
+
+  <nav id="bottomnav" aria-label="Main navigation"></nav>
+  <div id="toast" role="status"></div>
+  <div id="modalRoot"></div>
+
+  <script src="js/planner-core.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

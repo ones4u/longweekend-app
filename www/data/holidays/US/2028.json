@@ -1,0 +1,122 @@
+{
+ "country": "US",
+ "year": 2028,
+ "status": "official",
+ "checked": "2026-12-22",
+ "reviewDue": "2027-01-15",
+ "weekend": [
+  "Sat",
+  "Sun"
+ ],
+ "subdivisions": null,
+ "sources": [
+  {
+   "label": "U.S. Office of Personnel Management (OPM) — Federal Holidays (2026–2028 schedules)",
+   "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "checked": "2026-12-22"
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2028-01-17",
+   "name": "Birthday of Martin Luther King, Jr.",
+   "localName": "MLK Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-02-21",
+   "name": "Washington's Birthday",
+   "localName": "Presidents' Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-05-29",
+   "name": "Memorial Day",
+   "localName": "Memorial Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-06-19",
+   "name": "Juneteenth National Independence Day",
+   "localName": "Juneteenth",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-07-04",
+   "name": "Independence Day",
+   "localName": "July 4",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Tue"
+  },
+  {
+   "date": "2028-09-04",
+   "name": "Labor Day",
+   "localName": "Labor Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-10-09",
+   "name": "Columbus Day",
+   "localName": "Columbus Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-11-10",
+   "name": "Veterans Day (observed)",
+   "localName": "Veterans Day observed",
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "November 11 falls on Saturday — observed Friday",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2028-11-23",
+   "name": "Thanksgiving Day",
+   "localName": "Thanksgiving",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Thu"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "localName": "Christmas Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  }
+ ],
+ "notes": "2028 OPM Federal Holidays schedule. New Year's Day 2028 is observed on Friday, December 31, 2027 (listed in the 2027 file). 연방 공휴일(OPM) 기준입니다. 주(state) 공휴일은 포함하지 않았습니다. 토·일요일 공휴일은 OPM 규정에 따라 직전 금요일·다음 월요일에 대체(observed)됩니다."
+}

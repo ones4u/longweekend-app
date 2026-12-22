@@ -1,0 +1,177 @@
+{
+ "country": "CA",
+ "year": 2028,
+ "status": "estimated",
+ "checked": "2026-12-22",
+ "reviewDue": "2027-01-15",
+ "weekend": [
+  "Sat",
+  "Sun"
+ ],
+ "subdivisions": null,
+ "sources": [
+  {
+   "label": "Canada Revenue Agency — Public holidays (canada.ca)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/public-holidays.html",
+   "checked": "2026-12-22"
+  },
+  {
+   "label": "Canada Labour Code, Part III s.166 (general holidays) · Holidays Act",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/l-2/",
+   "checked": "2026-12-22"
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "localName": "New Year's Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sat"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "localName": "Good Friday",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "localName": "Easter Monday",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-05-22",
+   "name": "Victoria Day",
+   "localName": "Victoria Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-07-01",
+   "name": "Canada Day",
+   "localName": "Canada Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sat"
+  },
+  {
+   "date": "2028-07-03",
+   "name": "Canada Day (observed)",
+   "localName": "Canada Day observed",
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "July 1 falls on Saturday",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-08-07",
+   "name": "Civic Holiday",
+   "localName": "Civic Holiday",
+   "type": "public",
+   "substitute": false,
+   "regional": "Except Quebec",
+   "note": "Not statutory in Quebec; optional in some provinces",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-09-04",
+   "name": "Labour Day",
+   "localName": "Labour Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-09-30",
+   "name": "National Day for Truth and Reconciliation",
+   "localName": "Truth and Reconciliation Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sat"
+  },
+  {
+   "date": "2028-10-02",
+   "name": "Truth and Reconciliation Day (observed)",
+   "localName": "Observed",
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "September 30 falls on Saturday",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-10-09",
+   "name": "Thanksgiving Day",
+   "localName": "Thanksgiving",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-11-10",
+   "name": "Remembrance Day (observed)",
+   "localName": "Remembrance Day observed",
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "November 11 falls on Saturday — observed Friday",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2028-11-11",
+   "name": "Remembrance Day",
+   "localName": "Remembrance Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sat"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "localName": "Christmas Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-12-26",
+   "name": "Boxing Day",
+   "localName": "Boxing Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Tue"
+  }
+ ],
+ "notes": "Calculated from federal general holiday rules — CRA has not yet published 2028 dates. Province-specific holidays are not included. 연방 일반 공휴일(Canada Labour Code) 기준입니다. 주·준주별 공휴일(Family Day, 성장성 장 축일 등)은 다릅니다. 2027·2028년은 CRA 공식 발표 전 규칙으로 계산한 추정치입니다."
+}

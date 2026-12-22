@@ -1,0 +1,252 @@
+{
+ "country": "KR",
+ "year": 2026,
+ "status": "official",
+ "checked": "2026-12-22",
+ "reviewDue": "2027-01-15",
+ "weekend": [
+  "Sat",
+  "Sun"
+ ],
+ "subdivisions": null,
+ "sources": [
+  {
+   "label": "관공서의 공휴일에 관한 규정 (국가법령정보센터) — 대체공휴일 규칙",
+   "url": "https://www.law.go.kr/",
+   "checked": "2026-12-22"
+  },
+  {
+   "label": "우주항공청 「2027년 월력요항」·한국천문연구원 달력자료 (2026-06-29)",
+   "url": "https://astro.kasi.re.kr/kor/life/post/calendarData",
+   "checked": "2026-12-22"
+  },
+  {
+   "label": "인사혁신처 — 관공서의 공휴일·대체공휴일 안내",
+   "url": "https://www.mpm.go.kr/",
+   "checked": "2026-12-22"
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day",
+   "localName": "신정",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Thu"
+  },
+  {
+   "date": "2026-02-16",
+   "name": "Seollal Holiday",
+   "localName": "설날 연휴",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2026-02-17",
+   "name": "Seollal",
+   "localName": "설날",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Tue"
+  },
+  {
+   "date": "2026-02-18",
+   "name": "Seollal Holiday",
+   "localName": "설날 연휴",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Wed"
+  },
+  {
+   "date": "2026-03-01",
+   "name": "Independence Movement Day",
+   "localName": "삼일절",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sun"
+  },
+  {
+   "date": "2026-03-02",
+   "name": "Independence Movement Day (substitute)",
+   "localName": "삼일절 대체공휴일",
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "삼일절이 일요일",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Labour Day",
+   "localName": "노동절",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2026-05-05",
+   "name": "Children's Day",
+   "localName": "어린이날",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Tue"
+  },
+  {
+   "date": "2026-05-24",
+   "name": "Buddha's Birthday",
+   "localName": "부처님오신날",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sun"
+  },
+  {
+   "date": "2026-05-25",
+   "name": "Buddha's Birthday (substitute)",
+   "localName": "부처님오신날 대체공휴일",
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "부처님오신날이 일요일",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2026-06-03",
+   "name": "Local Election Day",
+   "localName": "전국동시지방선거일",
+   "type": "temporary",
+   "substitute": false,
+   "regional": null,
+   "note": "선거일 공휴일 (2026-06-03 예정)",
+   "weekday": "Wed"
+  },
+  {
+   "date": "2026-06-06",
+   "name": "Memorial Day",
+   "localName": "현충일",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sat"
+  },
+  {
+   "date": "2026-07-17",
+   "name": "Constitution Day",
+   "localName": "제헌절",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2026-08-15",
+   "name": "Liberation Day",
+   "localName": "광복절",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sat"
+  },
+  {
+   "date": "2026-08-17",
+   "name": "Liberation Day (substitute)",
+   "localName": "광복절 대체공휴일",
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "광복절이 토요일",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2026-09-24",
+   "name": "Chuseok Holiday",
+   "localName": "추석 연휴",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Thu"
+  },
+  {
+   "date": "2026-09-25",
+   "name": "Chuseok",
+   "localName": "추석",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2026-09-26",
+   "name": "Chuseok Holiday",
+   "localName": "추석 연휴",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sat"
+  },
+  {
+   "date": "2026-10-03",
+   "name": "National Foundation Day",
+   "localName": "개천절",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sat"
+  },
+  {
+   "date": "2026-10-05",
+   "name": "National Foundation Day (substitute)",
+   "localName": "개천절 대체공휴일",
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "개천절이 토요일",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2026-10-09",
+   "name": "Hangeul Day",
+   "localName": "한글날",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day",
+   "localName": "기독탄신일",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  }
+ ],
+ "notes": "관공서의 공휴일에 관한 규정 + 우주항공청/한국천문연구원 월력요항. 2026년부터 노동절(5/1)·제헌절(7/17)이 공휴일로 지정되었고 대체공휴일 대상입니다. 임시공휴일·선거일은 발표 시 변경될 수 있습니다. 음력 기반 공휴일(설·추석·부처님오신날)은 월력요항 확정 기준입니다. 임시공휴일·선거일은 정부 발표 시 추가·변경될 수 있으며, 2026년부터 노동절(5/1)과 제헌절(7/17)이 공휴일(대체공휴일 대상)입니다."
+}

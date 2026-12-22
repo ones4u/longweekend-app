@@ -1,0 +1,102 @@
+{
+ "country": "GB",
+ "year": 2027,
+ "status": "official",
+ "checked": "2026-12-22",
+ "reviewDue": "2027-01-15",
+ "weekend": [
+  "Sat",
+  "Sun"
+ ],
+ "subdivisions": null,
+ "sources": [
+  {
+   "label": "GOV.UK — UK bank holidays (england-and-wales), JSON feed",
+   "url": "https://www.gov.uk/bank-holidays.json",
+   "checked": "2026-12-22"
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2027-01-01",
+   "name": "New Year’s Day",
+   "localName": null,
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "localName": null,
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2027-03-29",
+   "name": "Easter Monday",
+   "localName": null,
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2027-05-03",
+   "name": "Early May bank holiday",
+   "localName": null,
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2027-05-31",
+   "name": "Spring bank holiday",
+   "localName": null,
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2027-08-30",
+   "name": "Summer bank holiday",
+   "localName": null,
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2027-12-27",
+   "name": "Christmas Day",
+   "localName": null,
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "Substitute day",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2027-12-28",
+   "name": "Boxing Day",
+   "localName": null,
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "Substitute day",
+   "weekday": "Tue"
+  }
+ ],
+ "notes": "England & Wales bank holidays from the GOV.UK feed. Scotland and Northern Ireland have additional or different bank holidays (e.g. 2 January, St Patrick's Day, Battle of the Boyne, St Andrew's Day). 잉글랜드·웨일스 기준(GOV.UK)입니다. 스코틀랜드(1/2, 세인트앤드루스데이 등)와 북아일랜드(성패트릭데이, 보인강 전투 등)는 추가·다른 공휴일이 있습니다."
+}

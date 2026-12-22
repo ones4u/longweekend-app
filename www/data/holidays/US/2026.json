@@ -1,0 +1,132 @@
+{
+ "country": "US",
+ "year": 2026,
+ "status": "official",
+ "checked": "2026-12-22",
+ "reviewDue": "2027-01-15",
+ "weekend": [
+  "Sat",
+  "Sun"
+ ],
+ "subdivisions": null,
+ "sources": [
+  {
+   "label": "U.S. Office of Personnel Management (OPM) — Federal Holidays (2026–2028 schedules)",
+   "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "checked": "2026-12-22"
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day",
+   "localName": "New Year's Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Thu"
+  },
+  {
+   "date": "2026-01-19",
+   "name": "Birthday of Martin Luther King, Jr.",
+   "localName": "MLK Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2026-02-16",
+   "name": "Washington's Birthday",
+   "localName": "Presidents' Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2026-05-25",
+   "name": "Memorial Day",
+   "localName": "Memorial Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2026-06-19",
+   "name": "Juneteenth National Independence Day",
+   "localName": "Juneteenth",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2026-07-03",
+   "name": "Independence Day (observed)",
+   "localName": "July 4 observed",
+   "type": "substitute",
+   "substitute": true,
+   "regional": null,
+   "note": "July 4 falls on Saturday — observed Friday",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2026-09-07",
+   "name": "Labor Day",
+   "localName": "Labor Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2026-10-12",
+   "name": "Columbus Day",
+   "localName": "Columbus Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2026-11-11",
+   "name": "Veterans Day",
+   "localName": "Veterans Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Wed"
+  },
+  {
+   "date": "2026-11-26",
+   "name": "Thanksgiving Day",
+   "localName": "Thanksgiving",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Thu"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day",
+   "localName": "Christmas Day",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  }
+ ],
+ "notes": "2026 OPM Federal Holidays schedule. Observed dates for Saturday/Sunday holidays are included as substitute entries. State holidays are not included. 연방 공휴일(OPM) 기준입니다. 주(state) 공휴일은 포함하지 않았습니다. 토·일요일 공휴일은 OPM 규정에 따라 직전 금요일·다음 월요일에 대체(observed)됩니다."
+}

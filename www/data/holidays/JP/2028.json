@@ -1,0 +1,187 @@
+{
+ "country": "JP",
+ "year": 2028,
+ "status": "estimated",
+ "checked": "2026-12-22",
+ "reviewDue": "2027-01-15",
+ "weekend": [
+  "Sat",
+  "Sun"
+ ],
+ "subdivisions": null,
+ "sources": [
+  {
+   "label": "内閣府 — 国民の祝日について (2026・2027年 国民の祝日・休日)",
+   "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+   "checked": "2026-12-22"
+  },
+  {
+   "label": "国立天文台 — 令和9(2027)年暦要項",
+   "url": "https://www.nao.ac.jp/news/topics/2026/20260202-rekiyoko.html",
+   "checked": "2026-12-22"
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "localName": "元日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sat"
+  },
+  {
+   "date": "2028-01-10",
+   "name": "Coming of Age Day",
+   "localName": "成人の日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-02-11",
+   "name": "National Foundation Day",
+   "localName": "建国記念の日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2028-02-23",
+   "name": "Emperor's Birthday",
+   "localName": "天皇誕生日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Wed"
+  },
+  {
+   "date": "2028-03-20",
+   "name": "Vernal Equinox Day (estimated)",
+   "localName": "春分の日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "国家天文台 발표 전 추정일",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-04-29",
+   "name": "Showa Day",
+   "localName": "昭和の日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Sat"
+  },
+  {
+   "date": "2028-05-03",
+   "name": "Constitution Memorial Day",
+   "localName": "憲法記念日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Wed"
+  },
+  {
+   "date": "2028-05-04",
+   "name": "Greenery Day",
+   "localName": "みどりの日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Thu"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Children's Day",
+   "localName": "こどもの日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2028-07-17",
+   "name": "Marine Day",
+   "localName": "海の日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-08-11",
+   "name": "Mountain Day",
+   "localName": "山の日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2028-09-18",
+   "name": "Respect for the Aged Day",
+   "localName": "敬老の日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-09-22",
+   "name": "Autumnal Equinox Day (estimated)",
+   "localName": "秋分の日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "국립천문대 발표 전 추정일",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2028-10-09",
+   "name": "Sports Day",
+   "localName": "スポーツの日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Mon"
+  },
+  {
+   "date": "2028-11-03",
+   "name": "Culture Day",
+   "localName": "文化の日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Fri"
+  },
+  {
+   "date": "2028-11-23",
+   "name": "Labor Thanksgiving Day",
+   "localName": "勤労感謝の日",
+   "type": "public",
+   "substitute": false,
+   "regional": null,
+   "note": "",
+   "weekday": "Thu"
+  }
+ ],
+ "notes": "Estimated: 内閣府 publishes 2028 holidays in February 2027; 春分の日/秋分の日 are announced by 国立天文台 in February 2027. Dates here are calculated from the statutory rules. 내각부 공휴일 목록 기준이며, 일요일 공휴일의 振替休日과 国民の休日(9/22 등)을 포함합니다. 2028년은 내각부·국립천문대 발표(2027년 2월) 전 추정치입니다."
+}
