@@ -97,12 +97,14 @@
   function countryChips(attr, current, multi) {
     return core.COUNTRIES.map(function (c) {
       var on = multi ? current.indexOf(c.iso) !== -1 : current === c.iso;
-      return '<button type="button" class="chip" ' + attr + '="' + c.iso + '" aria-pressed="' + on + '">' + esc(state.lang === "ko" ? c.nameKo : c.name) + "</button>";
+      var a = attr === "data-set" ? 'data-set="country=' + c.iso + '"' : attr + '="' + c.iso + '"';
+      return '<button type="button" class="chip" ' + a + ' aria-pressed="' + on + '">' + esc(state.lang === "ko" ? c.nameKo : c.name) + "</button>";
     }).join("");
   }
   function yearChips(attr, current) {
     return [2026, 2027, 2028].map(function (y) {
-      return '<button type="button" class="chip" ' + attr + '="' + y + '" aria-pressed="' + (current === y) + '">' + y + "</button>";
+      var a = attr === "data-set" ? 'data-set="year=' + y + '"' : attr + '="' + y + '"';
+      return '<button type="button" class="chip" ' + a + ' aria-pressed="' + (current === y) + '">' + y + "</button>";
     }).join("");
   }
   function ptoChips() {
